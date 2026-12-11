@@ -213,7 +213,7 @@ export default function Board() {
             { img: "/junta1.png",     name: "Álvaro\nCastillo",      role: "Vicepresidente" },
             { img: "/junta2.jpg",     name: "Lucas\nDougherty",      role: "Tesorero" },
             { img: "/junta3.jpg",     name: "Yolanda\nMayora",       role: "Secretaria" },
-            { img: "/junta4.png",     name: "Alfonso\nBosch",        role: "Vocal I" },
+            { img: "/junta4.png",     name: "Alfonso Rafael\nBosch", role: "Vocal I" },
             { img: "/junta5.png",     name: "Edna\nLima",            role: "Vocal II" },
             { img: "/junta6.png",     name: "Carlos\nMérida",        role: "Vocal III" },
           ].map(({ img, name, role }) => (
